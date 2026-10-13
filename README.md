@@ -1,52 +1,28 @@
 
+# AI Chatbot
 
-\# Python Chatbot
+A Python-based chatbot with a graphical user interface built using Tkinter.
 
+## Features
+- Interactive chat window
+- Greeting responses
+- Current date and time
+- Basic Python information
+- Send button and Enter key support
 
+## Technologies Used
+- Python
+- Tkinter
+- datetime
+- random
 
-A simple rule-based chatbot built using Python.
+## How to Run
+1. Install Python 3.
+2. Clone or download this repository.
+3. Open Command Prompt in the project folder.
+4. Run:
 
+   python chatbot.py
 
-
-\## Features
-
-\- Responds to greetings
-
-\- Displays current time and date
-
-\- Answers basic Python questions
-
-\- Handles help and exit commands
-
-
-
-\## Technologies Used
-
-\- Python
-
-\- datetime
-
-\- random
-
-
-
-\## How to Run
-
-1\. Install Python 3.
-
-2\. Open Command Prompt in the project folder.
-
-3\. Run:
-
-
-
-&#x20;  python chatbot.py
-
-
-
-\## Author
-
+## Author
 Reshma
-
-
-
